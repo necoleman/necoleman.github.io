@@ -2,3 +2,4 @@ theme: jekyll-theme-slate
 site:
   title: Itinerant Data Scientist
   description: "Interesting Ideas"
+# orcid: 0000-0000-0000-0000  # uncomment and set your iD to emit citation_author_orcid

@@ -7,7 +7,7 @@ Born and bred a Hoosier, I've adopted Chicagoland. I live in Evanston, Illinois 
 
 ### In my work, I... 
 
-lead scientists and engineers in the Incubation Lab at The Hartford. We wrk to find new technology solutions to business problems and  measure their potential value. We have studied data products, evaluated technology vendors, and built proofs of concept and deployed them to production.
+lead scientists and engineers in the Incubation Lab at The Hartford. We work to find new technology solutions to business problems and measure their potential value. We have studied data products, evaluated technology vendors, and built proofs of concept and deployed them to production.
 
 In previous lives, I've... 
 - Been the only data professional at Dina, a healthtech startup, where I owned the full data stack, from third party data and production ETL all the way to customer analytics, company KPIs, and building a predictive model deployment platform
